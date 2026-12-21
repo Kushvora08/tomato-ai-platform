@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Tomato AI Platform
 
 An internal AI platform prototype for Tomato: one OpenAI-compatible gateway, team-level controls, provider failover, async observability, a prompt/eval workflow, and a refund agent that uses tools through the gateway.
@@ -128,3 +129,6 @@ web/
 5. Use **Teams & keys** to create a team, tune the RPM/budget/policy, or rotate its key.
 
 The required public GitHub repository is not created or pushed by this local project scaffold. Publish it after the brief unlocks and add the remote URL here.
+=======
+# tomato-ai-platform
+>>>>>>> 378dc2169922d01f0e8412e32b5ed67e7a50d2dc
