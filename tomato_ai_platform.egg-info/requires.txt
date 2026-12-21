@@ -1,0 +1,7 @@
+fastapi<1,>=0.115
+starlette<0.50,>=0.40
+uvicorn[standard]<1,>=0.34
+httpx<1,>=0.28
+redis<7,>=5.2
+pydantic<3,>=2.10
+jsonschema<5,>=4.23

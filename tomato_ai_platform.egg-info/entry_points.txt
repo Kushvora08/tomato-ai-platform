@@ -1,0 +1,5 @@
+[console_scripts]
+tomato-control = tomato.control:run
+tomato-dev = tomato.devserver:run
+tomato-gateway = tomato.gateway:run
+tomato-worker = tomato.worker:run

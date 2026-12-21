@@ -1,0 +1,35 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "tomato-ai-platform"
+version = "0.1.0"
+description = "Tomato's internal AI gateway, control plane, eval runner, and refund agent"
+requires-python = ">=3.11"
+dependencies = [
+  "fastapi>=0.115,<1",
+  "starlette>=0.40,<0.50",
+  "uvicorn[standard]>=0.34,<1",
+  "httpx>=0.28,<1",
+  "redis>=5.2,<7",
+  "pydantic>=2.10,<3",
+  "jsonschema>=4.23,<5",
+]
+
+[project.scripts]
+tomato-gateway = "tomato.gateway:run"
+tomato-control = "tomato.control:run"
+tomato-worker = "tomato.worker:run"
+tomato-dev = "tomato.devserver:run"
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"
+
+[tool.setuptools.packages.find]
+include = ["tomato*"]
+exclude = ["web*"]
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B"]
